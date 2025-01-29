@@ -13,7 +13,7 @@ In this lab, we fixed some code that did not work, learned how to edit text cell
 
 overview:
 One example of formatted printing was:
-```
+```python
 print(f"pi is approximately equal to: {pi:.5f}")
 ```
 
