@@ -11,9 +11,9 @@ review:
 
 overview:
 One example of formatted printing was:
-'''
+```
 python
-'''
+```
 print(f"pi is approximately equal to: {pi:.5f}")
 
 summary: 
