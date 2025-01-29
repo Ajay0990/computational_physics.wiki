@@ -18,7 +18,7 @@ print(f"pi is approximately equal to: {pi:.5f}")
 ```
 
 one example of lists and append was:
-```
+```python
 num = []
 num.append(16)
 num.append(25)
@@ -29,7 +29,7 @@ num.append(225)
 This created an empty list and added numbers to it. 
 
 An example of loops that we practiced was: 
-```
+```python
 y=[]
 for i in range(1,1001):
   y.append(i*13)
