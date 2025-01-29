@@ -40,3 +40,4 @@ print(len(y))
 this was a loop where we addded 1000 numbers to a list and checked to see if we actually added 1000 numbers to the list. 
 
 
+![image](https://github.com/user-attachments/assets/f0fdaa84-d1a1-4556-b7c0-a233e6325253)
