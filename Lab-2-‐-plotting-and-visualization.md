@@ -107,7 +107,7 @@ plt.title("A charged particle in a magnetic field")
 ```
 which resulted in this plot:
 ![image](https://github.com/user-attachments/assets/dbf9465f-7811-48a1-b2bd-4e6382d2d309)
-
+# bar graph:
 For the plot of my choice, I followed a bar graph tutorial and made this plot:![image](https://github.com/user-attachments/assets/72559047-6fda-4df6-8685-68cea5cfeeee)
 
 for reference, the code was:
