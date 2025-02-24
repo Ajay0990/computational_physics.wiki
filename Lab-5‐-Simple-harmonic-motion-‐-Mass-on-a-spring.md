@@ -16,3 +16,5 @@ Part 3: Model Motion with the Euler-Cromer Method
 
 ## Goal:
 The goal of this lab was to learn how to use the Euler Cromer method and why it is useful. 
+
+# Background
