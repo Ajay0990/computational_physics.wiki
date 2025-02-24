@@ -1,4 +1,5 @@
 #Overview:
+
 Part 1: Visualize Data and Determine Analytic Solution
 - Plot data of mass oscillating on a spring
 - determine the analytic solution
