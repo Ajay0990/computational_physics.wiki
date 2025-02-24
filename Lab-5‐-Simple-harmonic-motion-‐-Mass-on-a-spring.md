@@ -1,4 +1,4 @@
-#Overview:
+# Overview:
 
 Part 1: Visualize Data and Determine Analytic Solution
 - Plot data of mass oscillating on a spring
@@ -13,3 +13,7 @@ Part 3: Model Motion with the Euler-Cromer Method
 - Implement the Euler-Cromer method
 - Compare Euler-Cromer solution with your analytic solution
 - Plot the energy of the Euler solution vs time.
+
+## Goal:
+
+The goal of this lab was to learn how to use the Euler Cromer method and why it is useful. 
