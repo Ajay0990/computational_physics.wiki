@@ -15,5 +15,4 @@ Part 3: Model Motion with the Euler-Cromer Method
 - Plot the energy of the Euler solution vs time.
 
 ## Goal:
-
 The goal of this lab was to learn how to use the Euler Cromer method and why it is useful. 
