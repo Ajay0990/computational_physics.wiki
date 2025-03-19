@@ -98,3 +98,13 @@ This function takes in the lists that the calculate function outputs and makes p
 
 ## Main function:
 
+The main function that I wrote was:
+```python
+def main(x0,y0,v0x,v0y,tmax,dt, cromer = True):
+  tarr,xarr,yarr,vxarr,vyarr = initialize(x0,y0,v0x,v0y,tmax,dt)
+  tarr,xarr,yarr,vxarr,vyarr = calculate(tarr,xarr,yarr,vxarr,vyarr,dt, cromer = cromer)
+  make_plots(tarr, xarr,yarr, vxarr, vyarr)
+```
+The reason why we use this function is to be able to put the values into one function and have everything be calculated and outputted as plots instead of manually running data trough multiple functions. In this function, we can see that we assign the values of t, positions, and velocities into the initialize function. Then we use the same variables into the calculate function, and finally we take those lists and put them into the pot function to make our plots. The output of this main function are the plots. 
+
+
