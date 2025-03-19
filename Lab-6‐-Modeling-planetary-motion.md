@@ -13,7 +13,7 @@ In this lab, we will:
 
 ## Initialize function:
 The initialize function for this system looked like:
-`python
+python`
 def initialize(x0,y0,v0x,v0y,tmax,dt):
   #creates empty lists for x,y,vx,vy,and time. Puts x0,y0,v0y,v0x as the first values of the lists.
   nsteps = int(tmax/dt)
@@ -32,7 +32,7 @@ The purpose of this function was to create empty lists of time, x position, y po
 
 ## Distance function:
 The distance function for this system looks like:
-`python
+python`
 def distance(x,y):
   r = np.sqrt(x**2+y**2)
   return r
@@ -41,7 +41,7 @@ This function was determined with the thought that the sun stays at the same pos
 
 ## Calculate function:
 The calculate function for this system was
-`python
+python`
 def calculate(tarr,xarr,yarr,vxarr,vyarr,dt, cromer = True):
 
   for i in range(1,len(tarr)):
@@ -64,7 +64,7 @@ In this function, we take in the lits from the initialize function and we use th
 
 ## Make plots function:
 The function to make plots for this system was
-`python
+python`
 def make_plots(tarr, xarr,yarr, vxarr, vyarr):
   plt.figure(figsize=(15,4))
   plt.subplots_adjust(wspace=.35)
