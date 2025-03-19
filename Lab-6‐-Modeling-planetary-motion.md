@@ -107,4 +107,69 @@ def main(x0,y0,v0x,v0y,tmax,dt, cromer = True):
 ```
 The reason why we use this function is to be able to put the values into one function and have everything be calculated and outputted as plots instead of manually running data trough multiple functions. In this function, we can see that we assign the values of t, positions, and velocities into the initialize function. Then we use the same variables into the calculate function, and finally we take those lists and put them into the pot function to make our plots. The output of this main function are the plots. 
 
+## Running the program:
+We used these initial values and ran the main function:
+```python
+x0 =  1
+y0 =  0
+v0x =  0# initial x velocity in AU/yr
+v0y =  2*np.pi# initial y velocity in AU/yr
+tmax = 1# time in years
+dt = 0.01# time step in years
 
+main(x0,y0,v0x,v0y,tmax,dt, cromer = True)# call main
+```
+With these values we get these plots: 
+![image](https://github.com/user-attachments/assets/c9b894ad-18b5-43ff-b54f-0b24ffa97cca)
+
+These plots shows the path of the Earth orbiting the sun.
+
+Modifying the initial velocity to  2*np.pi+1, we see these plots:
+![image](https://github.com/user-attachments/assets/550a298d-9df2-4a78-8030-fe3834437627)
+
+We can see the the orbit becomes larger and we see that the other plots have some fluctuation. 
+
+But now decreasing the velocity to: 2*np.pi - 1
+we see: 
+![image](https://github.com/user-attachments/assets/a5b361f5-5ca4-4ff6-b044-292f31c262d6)
+Notice how the orbit becomes smaller and the other graphs now seem to have what looks like sinusoidal waves. 
+
+Now returning the velocity to normal and increasing tmax, in this case I increased it to 4 years, we see these plots:
+![image](https://github.com/user-attachments/assets/20cff37e-383d-40b8-a8a8-846496020700)
+
+I'm only going to include the 4 year version of the plots because as you can see, the panet stays in the same orbit and the system shows that the orbit of the planet is stable.
+
+## Euler vs Euler-cromer method:
+
+Previous plots showed what the orbit looks like while using the Euler-Cromer method. Now we will see what happens when we use the Euler method to model the system:
+![image](https://github.com/user-attachments/assets/52e6d7df-0d43-407d-bc1b-067c120b9c84)
+One of the most appealing things that you may notice is the spiral in the first graph. We see that by modeling with the Euler method, it simulates the system, showing that the orbit is not stable and the planet spirals further and further away from the sun. 
+
+## Adapting the model to accommodate other planets:
+
+I chose to adapt my model to Mercurey, however it can be adapted to other planets, just by changing the e, a, mp, and tmax values. 
+the code for this looked like
+```python
+e=0.206
+a=0.39
+G = 6.6743E-11
+msun = 2E33
+mp = 2.4E23
+rmax = a*(1+e)
+v = 2*np.pi*np.sqrt((1-e)/a*(1+e)*(1+(mp/msun)))
+
+x0 = 0.39
+y0 = 0
+v0x = 0
+v0y = v
+tmax = 0.25
+dt = 0.01
+
+main(x0,y0,v0x,v0y,tmax,dt, cromer = True)
+```
+We are able to model the motion of other planets by using the values above to calculate the maximum distance that the planet revolves at, and we calculate the value of v which is inputted as v0y. 
+
+This generated these plots:
+![image](https://github.com/user-attachments/assets/1901ee93-35ed-4387-b974-38cac381595e)
+
+We can see that the orbit for Mercury is smaller than the orbit of the sun and we also notice that the time it takes to revolve around the sun is less than the time it takes for the Earth to revolve around the sun. 
