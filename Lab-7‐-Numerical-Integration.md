@@ -39,4 +39,8 @@ This function creates y values to be plotted against the x values to make a circ
 To make a circle, I used np.linspace to create a circle that has x-values that range from -2 to 2, creating a half circle. Since the area of a circle is known as pi*r^2, and we have a half-circle, the area of our circle will be 1/2*pi*2^2 which will be equal to 2*pi. when we put our values of x into our functions, we see that the area calculated based on or functions is 6.27643 which is close to the value of 2*pi. 
 Calculating the percent error of our function, we see that the percent error is 2.8301998414553408e-14 percent. 
 
+Next, we explored what would happen if we increased the amount of steps in our x-values. We increased the steps to 1000 instead of 100. By doing this, we saw that the percent error is 0.00000 percent. The percent error was so small that it was rounded to 0. 
+
+
+
 
