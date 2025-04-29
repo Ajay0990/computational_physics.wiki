@@ -62,3 +62,34 @@ to get a graph of power vs period which looked like:
 
 
 ## Building square waves from cosine functions:
+
+To build the functions, we used this code:
+
+```python
+T = 1# Period is 1 sec
+a0 = 1 # no DC offset
+w0 = 2*np.pi/T
+
+# try adding 50 sine functions together
+# let the frequency increase each time, and
+# let the amplitude decrease as the frequency increases
+sum = 0
+t = np.linspace(0,4,100)
+for i in range(1,100,2):
+  # compute a new sine function
+  fsin = a0/i*np.sin(i*w0*t)
+  # plot the sine versus time
+  plt.plot(t,fsin)
+  # add the new function to the sum
+  sum += fsin
+# plot the sumwave vs time
+plt.plot(t,sum)
+plt.xlabel("sum")
+plt.ylabel("time")
+```
+This ends up giving us this plot: 
+
+![image](https://github.com/user-attachments/assets/9306258d-fb7a-46db-87a8-5f4eba583ef3)
+
+
+As you can see, the square wave is plotted with a few other waves. The square wave is made by summing the other waves together. 
