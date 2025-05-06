@@ -93,3 +93,7 @@ This ends up giving us this plot:
 
 
 As you can see, the square wave is plotted with a few other waves. The square wave is made by summing the other waves together. 
+
+#  Analyzing Sound of Musical Instruments
+For this part of the lab, we imported some sound from a turmpet and a piano. Plotting the sounds they look like:
+![image](https://github.com/user-attachments/assets/c9f5c7e6-691c-4422-946c-6d755c375b81)
