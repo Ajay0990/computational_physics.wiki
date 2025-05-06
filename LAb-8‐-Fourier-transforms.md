@@ -97,3 +97,37 @@ As you can see, the square wave is plotted with a few other waves. The square wa
 #  Analyzing Sound of Musical Instruments
 For this part of the lab, we imported some sound from a turmpet and a piano. Plotting the sounds they look like:
 ![image](https://github.com/user-attachments/assets/c9f5c7e6-691c-4422-946c-6d755c375b81)
+![image](https://github.com/user-attachments/assets/808de70e-ff0a-4e9c-b9c9-0f2f1c666201)
+
+To analyze these frequencies, we had to use np.fft.rfft on both of the sounds. Then we calculated the time array by using this code:
+```python
+# calculate the time array
+timearrp = np.arange(len(piano))/44100
+timearrt = np.arange(len(trumpet))/44100
+# calculate dt
+dtp = timearrp[1] - timearrp[0]
+dtt = timearrt[1] - timearrt[0]
+# convert the output from rfft to a frequency spectrum
+freqp = np.fft.rfftfreq(len(timearrp), d = dtp)
+freqt = np.fft.rfftfreq(len(timearrt), d = dtt)
+
+
+# plot power vs frequency for piano
+plt.plot(freqp, Ppiano)
+plt.title("Piano")
+plt.ylabel("Period")
+plt.xlabel("frequency")
+plt.figure()
+# plot power vs frequency for trumpet
+plt.plot(freqt, Ptrumpet)
+plt.title("trumpet")
+plt.xlabel("frequency")
+plt.ylabel("Period")
+```
+
+this gave us these two plots:
+![image](https://github.com/user-attachments/assets/b0e89204-8bb1-409f-a53b-dc16b4cf4496)
+![image](https://github.com/user-attachments/assets/e52285c0-126a-4f2e-bfa3-dbd562ff6c81)
+
+Based on the frequency vs period, we can see that the two instruments were playing the same notes. However, the trumpet seems to output a larger range of frequencies while plying the note. 
+
